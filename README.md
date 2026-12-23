@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm Burak 👋
 
-<!--
-**burkylelouch/burkylelouch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build interactive web projects for online communities and live streams.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Kick Amfi Overlay](https://github.com/burkylelouch/kick-amfi-overlay)** — An interactive Kick chat experience built to run as an OBS browser source. Viewers can join the virtual auditorium and interact through chat.
+
+## Tools I use
+
+JavaScript · HTML · CSS
+
+---
+
+Thanks for stopping by—feel free to explore my projects!
